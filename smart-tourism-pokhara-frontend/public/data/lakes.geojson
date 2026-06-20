@@ -1,0 +1,76 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lake_1",
+        "name": "Phewa Lake",
+        "category": "Lakes",
+        "description": "A majestic freshwater lake stretching across western Pokhara, crucial for local ecology, tourism, and hydro-energy.",
+        "area_sq_km": 4.43
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [83.9300, 28.2160],
+            [83.9450, 28.2200],
+            [83.9520, 28.2180],
+            [83.9520, 28.2100],
+            [83.9500, 28.2000],
+            [83.9400, 28.2020],
+            [83.9250, 28.2080],
+            [83.9300, 28.2160]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lake_2",
+        "name": "Begnas Lake",
+        "category": "Lakes",
+        "description": "The third largest lake in Nepal, situated in Lekhnath municipal ward. Extremely popular for pristine, calm waters.",
+        "area_sq_km": 3.28
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [84.0900, 28.1600],
+            [84.1050, 28.1630],
+            [84.1150, 28.1550],
+            [84.1100, 28.1450],
+            [84.0950, 28.1480],
+            [84.0900, 28.1600]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lake_3",
+        "name": "Rupa Lake",
+        "category": "Lakes",
+        "description": "A long, narrow freshwater lake in the eastern suburbs, famous for cooperative-managed cage fish farming.",
+        "area_sq_km": 1.35
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [84.1100, 28.1450],
+            [84.1160, 28.1470],
+            [84.1200, 28.1380],
+            [84.1140, 28.1330],
+            [84.1080, 28.1380],
+            [84.1100, 28.1450]
+          ]
+        ]
+      }
+    }
+  ]
+}

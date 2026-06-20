@@ -1,0 +1,95 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "road_1",
+        "name": "Prithvi Highway",
+        "category": "Roads",
+        "description": "Major highway in Nepal connecting Pokhara with the capital city Kathmandu."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [83.9746, 28.1918],
+          [83.9850, 28.2020],
+          [84.0050, 28.2040],
+          [84.0300, 28.1980],
+          [84.0600, 28.1880],
+          [84.1000, 28.1750]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "road_2",
+        "name": "Siddhartha Highway",
+        "category": "Roads",
+        "description": "Highway connecting Pokhara southwards to Syangja, Palpa, and Sunauli border."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [83.9746, 28.1918],
+          [83.9650, 28.1870],
+          [83.9600, 28.1700],
+          [83.9550, 28.1500]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "road_3",
+        "name": "Lakeside Road",
+        "category": "Roads",
+        "description": "The tourist center avenue lining the eastern shore of Phewa Lake."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [83.9554, 28.2396],
+          [83.9570, 28.2250],
+          [83.9586, 28.2080],
+          [83.9635, 28.2060],
+          [83.9610, 28.2000]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "road_4",
+        "name": "Rashtra Bank Road (Link)",
+        "category": "Roads",
+        "description": "Connects Lakeside to the Siddhartha Highway junction."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [83.9610, 28.2000],
+          [83.9680, 28.1960],
+          [83.9746, 28.1918]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "road_5",
+        "name": "Chhorepatan Road",
+        "category": "Roads",
+        "description": "Access road from Siddhartha Highway to Devi's Falls and Gupteshwor Cave."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [83.9650, 28.1870],
+          [83.9594, 28.1904]
+        ]
+      }
+    }
+  ]
+}

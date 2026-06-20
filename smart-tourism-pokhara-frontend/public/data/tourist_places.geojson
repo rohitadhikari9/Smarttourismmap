@@ -1,0 +1,335 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_1",
+        "name": "Phewa Lake",
+        "category": "Natural Attraction",
+        "description": "Second largest lake of Nepal and the center of tourism in Pokhara, famous for boating and reflections of Machhapuchhre.",
+        "latitude": 28.2116699,
+        "longitude": 83.9487743,
+        "address": "Lakeside, Pokhara 33700, Nepal",
+        "opening_hours": "24 Hours",
+        "rating": 4.8,
+        "image_url": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9487743,
+          28.2116699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_2",
+        "name": "Begnas Lake",
+        "category": "Natural Attraction",
+        "description": "A quiet, clean freshwater lake in the south-east of Pokhara Valley, famous for boating, fishing, and resort getaways.",
+        "latitude": 28.1739,
+        "longitude": 84.0973,
+        "address": "Lekhnath, Pokhara 33700, Nepal",
+        "opening_hours": "24 Hours",
+        "rating": 4.7,
+        "image_url": "https://images.unsplash.com/photo-1578593139888-39622e2077ef?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0973,
+          28.1739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_3",
+        "name": "Rupa Lake",
+        "category": "Natural Attraction",
+        "description": "A serene, lesser-visited lake separated from Begnas by a forested ridge, renowned for traditional cage fisheries.",
+        "latitude": 28.1486,
+        "longitude": 84.1111,
+        "address": "Lekhnath, Pokhara 33700, Nepal",
+        "opening_hours": "24 Hours",
+        "rating": 4.6,
+        "image_url": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.1111,
+          28.1486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_4",
+        "name": "Seti Gorge",
+        "category": "Natural Attraction",
+        "description": "A deep, narrow river canyon where the turbulent, white Seti River runs carved through the city center.",
+        "latitude": 28.225,
+        "longitude": 83.988,
+        "address": "K.I. Singh Bridge, Pokhara 33700, Nepal",
+        "opening_hours": "6:00 AM - 6:00 PM",
+        "rating": 4.4,
+        "image_url": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.988,
+          28.225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_5",
+        "name": "Mahendra Cave",
+        "category": "Natural Attraction",
+        "description": "A large limestone cave famous for its natural stalactites and stalagmites, named after King Mahendra.",
+        "latitude": 28.2723928,
+        "longitude": 83.9791351,
+        "address": "Batulechaur, Pokhara 33700, Nepal",
+        "opening_hours": "7:00 AM - 6:00 PM",
+        "rating": 4.2,
+        "image_url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9791351,
+          28.2723928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_6",
+        "name": "Bat Cave",
+        "category": "Natural Attraction",
+        "description": "A narrow limestone cave home to thousands of bats, popular among adventure seekers and cave explorers.",
+        "latitude": 28.2675815,
+        "longitude": 83.9757023,
+        "address": "Batulechaur, Pokhara 33700, Nepal",
+        "opening_hours": "7:00 AM - 6:00 PM",
+        "rating": 4.1,
+        "image_url": "https://images.unsplash.com/photo-1618083707368-b3823daa2726?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9757023,
+          28.2675815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_7",
+        "name": "Devi's Falls",
+        "category": "Natural Attraction",
+        "description": "An extraordinary waterfall that cascades into a deep, narrow canal and tunnels into Gupteshwor Cave underground.",
+        "latitude": 28.1903588,
+        "longitude": 83.9594385,
+        "address": "Chhorepatan, Pokhara 33700, Nepal",
+        "opening_hours": "6:00 AM - 6:00 PM",
+        "rating": 4.5,
+        "image_url": "https://images.unsplash.com/photo-1596701062351-8c2c14d1fdd0?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9594385,
+          28.1903588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_8",
+        "name": "Sarangkot",
+        "category": "Tourist Attraction",
+        "description": "The premier hilltop viewpoint for sunrise, sunset, and world-class paragliding adventures over the lake valley.",
+        "latitude": 28.2445218,
+        "longitude": 83.9476542,
+        "address": "Sarangkot, Pokhara 33700, Nepal",
+        "opening_hours": "24 Hours",
+        "rating": 4.8,
+        "image_url": "https://images.unsplash.com/photo-1582298538104-fe2e74c27f59?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9476542,
+          28.2445218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_9",
+        "name": "World Peace Pagoda",
+        "category": "Tourist Attraction",
+        "description": "A massive white Buddhist stupa built by Japanese monks on Anadu Hill, offering panoramic views of Pokhara and the mountains.",
+        "latitude": 28.2010206,
+        "longitude": 83.9447414,
+        "address": "Anadu Hill, Pokhara 33700, Nepal",
+        "opening_hours": "8:00 AM - 6:00 PM",
+        "rating": 4.7,
+        "image_url": "https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9447414,
+          28.2010206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_10",
+        "name": "International Mountain Museum",
+        "category": "Tourist Attraction",
+        "description": "A world-class museum documenting mountaineering history, geological exhibits, and the rich culture of Himalayan tribes.",
+        "latitude": 28.1895092,
+        "longitude": 83.9810884,
+        "address": "Gharipatan, Pokhara 33700, Nepal",
+        "opening_hours": "9:00 AM - 5:00 PM",
+        "rating": 4.6,
+        "image_url": "https://images.unsplash.com/photo-1549880338-65ddcdfd017b?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9810884,
+          28.1895092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_11",
+        "name": "Bindhyabasini Temple",
+        "category": "Tourist Attraction",
+        "description": "One of the oldest temples in Pokhara, dedicated to Goddess Bindhyabasini, a guardian deity of the valley.",
+        "latitude": 28.2375103,
+        "longitude": 83.9841703,
+        "address": "Miruwa, Pokhara 33700, Nepal",
+        "opening_hours": "5:00 AM - 8:00 PM",
+        "rating": 4.6,
+        "image_url": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9841703,
+          28.2375103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_12",
+        "name": "Pumdikot Shiva Statue",
+        "category": "Tourist Attraction",
+        "description": "A colossal 51-foot tall Shiva statue perched on Pumdikot Hill, featuring 108 shivalingas and sweeping mountain views.",
+        "latitude": 28.1894,
+        "longitude": 83.9385,
+        "address": "Pumdibhumdi, Pokhara 33700, Nepal",
+        "opening_hours": "6:00 AM - 7:00 PM",
+        "rating": 4.7,
+        "image_url": "https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9385,
+          28.1894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_13",
+        "name": "Tal Barahi Temple",
+        "category": "Tourist Attraction",
+        "description": "A unique double-roofed Hindu pagoda temple dedicated to Goddess Durga, situated on a small island in Phewa Lake.",
+        "latitude": 28.209,
+        "longitude": 83.9569,
+        "address": "Phewa Lake Island, Pokhara 33700, Nepal",
+        "opening_hours": "6:00 AM - 6:00 PM",
+        "rating": 4.7,
+        "image_url": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9569,
+          28.209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_14",
+        "name": "Gupteshwor Mahadev Cave",
+        "category": "Tourist Attraction",
+        "description": "A sacred and geological cave opposite Devi's Falls, housing a natural stone shrine dedicated to Lord Shiva.",
+        "latitude": 28.1875,
+        "longitude": 83.9592,
+        "address": "Chhorepatan, Pokhara 33700, Nepal",
+        "opening_hours": "7:00 AM - 6:00 PM",
+        "rating": 4.5,
+        "image_url": "https://images.unsplash.com/photo-1618083707368-b3823daa2726?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9592,
+          28.1875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_15",
+        "name": "Pokhara International Airport",
+        "category": "Tourist Attraction",
+        "description": "The newly built international gateway to the Annapurna region, featuring modern terminal facilities.",
+        "latitude": 28.1897,
+        "longitude": 84.0149,
+        "address": "VNPR Airport, Pokhara 33700, Nepal",
+        "opening_hours": "24 Hours",
+        "rating": 4.6,
+        "image_url": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0149,
+          28.1897
+        ]
+      }
+    }
+  ]
+}

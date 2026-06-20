@@ -1,0 +1,71 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "trek_1",
+        "name": "Sarangkot-Naudanda Trek",
+        "category": "Trekking Routes",
+        "description": "An easy ridge trail starting from Sarangkot viewpoint and winding through villages to Naudanda, offering spectacular views of Annapurnas.",
+        "difficulty": "Easy to Moderate",
+        "distance_km": 9.5,
+        "duration": "3-4 hours"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [83.9441, 28.2458],
+          [83.9280, 28.2485],
+          [83.9150, 28.2520],
+          [83.9010, 28.2540],
+          [83.8820, 28.2580]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "trek_2",
+        "name": "Kahun Danda Trail",
+        "category": "Trekking Routes",
+        "description": "A short, rewarding hill climb to Kahun Danda (1,444m) watchtower overlooking the valley.",
+        "difficulty": "Moderate",
+        "distance_km": 5.2,
+        "duration": "2-3 hours"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [83.9980, 28.2320],
+          [84.0040, 28.2350],
+          [84.0110, 28.2380],
+          [84.0160, 28.2410],
+          [84.0200, 28.2430]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "trek_3",
+        "name": "Peace Pagoda Forest Loop",
+        "category": "Trekking Routes",
+        "description": "A loop trail climbing from Damside up Anadu Hill to the Peace Pagoda stupa, then descending to the lake shore.",
+        "difficulty": "Easy",
+        "distance_km": 4.8,
+        "duration": "2 hours"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [83.9600, 28.2000],
+          [83.9550, 28.1990],
+          [83.9490, 28.1995],
+          [83.9447, 28.2002],
+          [83.9440, 28.2050]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "heritage_1",
+        "name": "Tal Barahi Temple",
+        "category": "Heritage & Religious",
+        "description": "An iconic two-tiered Hindu pagoda-style temple dedicated to Goddess Durga, located on an island in Phewa Lake.",
+        "latitude": 28.209,
+        "longitude": 83.9569,
+        "address": "Phewa Lake Island, Pokhara 33700, Nepal",
+        "opening_hours": "6:00 AM - 6:00 PM",
+        "rating": 4.7,
+        "image_url": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9569,
+          28.209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "heritage_2",
+        "name": "Bindhyabasini Temple",
+        "category": "Heritage & Religious",
+        "description": "Perched on a hilltop in the old bazaar, it is one of the oldest Hindu temples in Pokhara, dedicated to Goddess Bhagwati.",
+        "latitude": 28.2375103,
+        "longitude": 83.9841703,
+        "address": "Miruwa, Pokhara 33700, Nepal",
+        "opening_hours": "5:00 AM - 8:00 PM",
+        "rating": 4.6,
+        "image_url": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9841703,
+          28.2375103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "heritage_3",
+        "name": "World Peace Pagoda",
+        "category": "Heritage & Religious",
+        "description": "A magnificent Buddhist peace monument built by Japanese monks to promote harmony and global peace, offering breathtaking vistas.",
+        "latitude": 28.2010206,
+        "longitude": 83.9447414,
+        "address": "Anadu Hill, Pokhara 33700, Nepal",
+        "opening_hours": "8:00 AM - 6:00 PM",
+        "rating": 4.7,
+        "image_url": "https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9447414,
+          28.2010206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "heritage_4",
+        "name": "Gupteshwor Mahadev Cave",
+        "category": "Heritage & Religious",
+        "description": "A holy cave containing a natural stalagmite Shiva Lingam, with a dramatic passage leading behind the waterfall of Devi's Falls.",
+        "latitude": 28.1876,
+        "longitude": 83.959,
+        "address": "Chhorepatan, Pokhara 33700, Nepal",
+        "opening_hours": "7:00 AM - 6:00 PM",
+        "rating": 4.5,
+        "image_url": "https://images.unsplash.com/photo-1618083707368-b3823daa2726?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.959,
+          28.1876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "heritage_5",
+        "name": "Matepani Gumba (Monastery)",
+        "category": "Heritage & Religious",
+        "description": "A beautiful Tibetan Buddhist monastery situated on a hill in eastern Pokhara, adorned with magnificent paintings and a giant Buddha statue.",
+        "latitude": 28.2255,
+        "longitude": 84.009,
+        "address": "Matepani, Pokhara 33700, Nepal",
+        "opening_hours": "6:00 AM - 7:00 PM",
+        "rating": 4.5,
+        "image_url": "https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.009,
+          28.2255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "heritage_6",
+        "name": "Jangchub Choeling Monastery",
+        "category": "Heritage & Religious",
+        "description": "Located in the Tashi Palkhel Tibetan settlement in Hemja, this monastery is a key center for Buddhist philosophy and spiritual life.",
+        "latitude": 28.2325,
+        "longitude": 83.958,
+        "address": "Hemja, Pokhara 33700, Nepal",
+        "opening_hours": "6:00 AM - 6:00 PM",
+        "rating": 4.4,
+        "image_url": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.958,
+          28.2325
+        ]
+      }
+    }
+  ]
+}

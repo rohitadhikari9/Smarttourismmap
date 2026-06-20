@@ -1,0 +1,81 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river_1",
+        "name": "Seti Gandaki River",
+        "category": "Rivers",
+        "description": "A major river flowing directly through Pokhara, famous for carving out deep, narrow gorges beneath the streets."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            83.978,
+            28.285
+          ],
+          [
+            83.982,
+            28.265
+          ],
+          [
+            83.985,
+            28.245
+          ],
+          [
+            83.988,
+            28.225
+          ],
+          [
+            83.992,
+            28.21
+          ],
+          [
+            84.008,
+            28.19
+          ],
+          [
+            84.025,
+            28.175
+          ],
+          [
+            84.04,
+            28.16
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river_2",
+        "name": "Harpan Khola",
+        "category": "Rivers",
+        "description": "The primary feeder stream that flows into Phewa Lake from the western Panchase ridge valley."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            83.87,
+            28.218
+          ],
+          [
+            83.89,
+            28.214
+          ],
+          [
+            83.91,
+            28.212
+          ],
+          [
+            83.928,
+            28.21
+          ]
+        ]
+      }
+    }
+  ]
+}

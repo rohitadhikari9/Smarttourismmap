@@ -1,0 +1,115 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "restaurant_1",
+        "name": "Moondance Restaurant",
+        "category": "Restaurants",
+        "description": "One of Lakeside's oldest and most famous dining spots, renowned for its woodfired pizzas, steaks, and cozy fireplace.",
+        "latitude": 28.2082523,
+        "longitude": 83.9575414,
+        "address": "Lakeside Rd, Pokhara 33700, Nepal",
+        "opening_hours": "11:00 AM - 11:00 PM",
+        "rating": 4.6,
+        "image_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9575414,
+          28.2082523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "restaurant_2",
+        "name": "Fresh Elements Restaurant",
+        "category": "Restaurants",
+        "description": "Modern European restaurant serving fresh organic salads, gourmet pizzas, and fresh pasta in a stylish garden courtyard.",
+        "latitude": 28.2114416,
+        "longitude": 83.9582761,
+        "address": "Middle Path, Lakeside, Pokhara 33700, Nepal",
+        "opening_hours": "7:00 AM - 10:00 PM",
+        "rating": 4.5,
+        "image_url": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9582761,
+          28.2114416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "restaurant_3",
+        "name": "Busy Bee Cafe",
+        "category": "Restaurants",
+        "description": "A lively restaurant and bar with live band performances every night, serving international pub food and drinks.",
+        "latitude": 28.2108905,
+        "longitude": 83.9569283,
+        "address": "Lakeside Rd, Pokhara 33700, Nepal",
+        "opening_hours": "12:00 PM - 2:00 AM",
+        "rating": 4.4,
+        "image_url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9569283,
+          28.2108905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "restaurant_4",
+        "name": "By The Way",
+        "category": "Restaurants",
+        "description": "Modern fusion lakefront restaurant serving cocktails, mocktails, continental dishes, and local Nepalese platters.",
+        "latitude": 28.209,
+        "longitude": 83.9555,
+        "address": "Lakeside Walkway, Pokhara 33700, Nepal",
+        "opening_hours": "10:00 AM - 12:00 AM",
+        "rating": 4.3,
+        "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9555,
+          28.209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "restaurant_5",
+        "name": "Olive Cafe",
+        "category": "Restaurants",
+        "description": "Cozy cafe serving excellent breakfast, freshly brewed organic coffee, sandwiches, and bakery items.",
+        "latitude": 28.2120759,
+        "longitude": 83.9572902,
+        "address": "Lakeside, Pokhara 33700, Nepal",
+        "opening_hours": "7:00 AM - 10:00 PM",
+        "rating": 4.5,
+        "image_url": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9572902,
+          28.2120759
+        ]
+      }
+    }
+  ]
+}

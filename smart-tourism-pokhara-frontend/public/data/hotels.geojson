@@ -1,0 +1,137 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hotel_1",
+        "name": "Temple Tree Resort & Spa",
+        "category": "Hotels",
+        "description": "Boutique resort with traditional Nepalese architecture, offering luxury rooms, spa, and pool.",
+        "latitude": 28.2059923,
+        "longitude": 83.9635441,
+        "address": "Gaurighat, Lakeside, Pokhara 33700, Nepal",
+        "opening_hours": "24 Hours",
+        "rating": 4.6,
+        "image_url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9635441,
+          28.2059923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hotel_2",
+        "name": "Hotel Barahi",
+        "category": "Hotels",
+        "description": "Premium hotel located in Lakeside Pokhara, featuring a large pool, cultural dance performances, and multiple dining options.",
+        "latitude": 28.2080247,
+        "longitude": 83.9586033,
+        "address": "Barahi Path, Lakeside, Pokhara 33700, Nepal",
+        "opening_hours": "24 Hours",
+        "rating": 4.5,
+        "image_url": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9586033,
+          28.2080247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hotel_3",
+        "name": "Waterfront Resort by KGH",
+        "category": "Hotels",
+        "description": "A beautiful resort right on the edges of Phewa Lake, offering stunning sunrise and sunset views.",
+        "latitude": 28.2396,
+        "longitude": 83.9554,
+        "address": "Sedi Bagar, Lakeside, Pokhara 33700, Nepal",
+        "opening_hours": "24 Hours",
+        "rating": 4.4,
+        "image_url": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9554,
+          28.2396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hotel_4",
+        "name": "Hotel Pokhara Grande",
+        "category": "Hotels",
+        "description": "5-star luxury hotel in Pardi, featuring state-of-the-art facilities, fine dining, spa, and fitness center.",
+        "latitude": 28.1917659,
+        "longitude": 83.9746312,
+        "address": "Pardi, Pokhara 33700, Nepal",
+        "opening_hours": "24 Hours",
+        "rating": 4.5,
+        "image_url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9746312,
+          28.1917659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hotel_5",
+        "name": "Fishtail Lodge",
+        "category": "Hotels",
+        "description": "A unique lodge accessible only by a shuttle pontoon boat across Phewa Lake, offering absolute tranquility and mountain views.",
+        "latitude": 28.2028,
+        "longitude": 83.9638,
+        "address": "Lakeside, Pokhara 33700, Nepal",
+        "opening_hours": "24 Hours",
+        "rating": 4.5,
+        "image_url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9638,
+          28.2028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hotel_6",
+        "name": "Rupakot Resort",
+        "category": "Hotels",
+        "description": "A luxury resort perched on a hill above Rupa and Begnas lakes, offering panoramic views of both lakes and the Annapurnas.",
+        "latitude": 28.1446,
+        "longitude": 84.1277,
+        "address": "Rupakot, Kaski, Nepal",
+        "opening_hours": "24 Hours",
+        "rating": 4.7,
+        "image_url": "https://images.unsplash.com/photo-1455587734955-081b22074882?auto=format&fit=crop&w=400&q=80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.1277,
+          28.1446
+        ]
+      }
+    }
+  ]
+}
